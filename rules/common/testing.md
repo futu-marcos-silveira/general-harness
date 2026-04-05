@@ -1,11 +1,19 @@
+
 # Testing Requirements
 
-## Minimum Test Coverage: 80%
+## What to Test
 
 Test Types (ALL required):
 1. **Unit Tests** - Individual functions, utilities, components
 2. **Integration Tests** - API endpoints, database operations
 3. **E2E Tests** - Critical user flows (framework chosen per language)
+
+## Test Coverage
+
+- Take 80% test coverage as a benchmark, not as a strict rule
+- Write meaningful tests - e.g. tests with some logic
+- Don't test getters and setters
+- Don't unit when is just a delegation
 
 ## Test-Driven Development
 

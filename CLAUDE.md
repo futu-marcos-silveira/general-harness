@@ -166,6 +166,12 @@ When setting up a new project, create this structure before writing any code. Th
 
 ---
 
+## Codebase Navigation
+
+When exploring an unfamiliar project, check for `docs/CODEMAPS/INDEX.md` first. If it exists, read it before using Glob/Grep — it provides a token-lean structural overview of the codebase (entry points, key modules, data flow). Generate codemaps with `/update-docs` after major features or refactoring.
+
+---
+
 ## Behavioral Rules
 
 - Do not expand scope without explicit request.
