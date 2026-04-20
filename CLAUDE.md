@@ -164,6 +164,34 @@ When setting up a new project, create this structure before writing any code. Th
 - Pending stories/epics: code snippets and design specs are allowed; they serve as implementation guidance until the story is implemented.
 - The planning files are navigation and status aids, not documentation mirrors of the code.
 
+### Plan Modes: Full vs Initial Handout
+
+Not every plan needs the full decomposition. Pick the mode up front and say so in `PLAN.md`.
+
+**Full plan** — the default described above. Decomposes to **story and task level**, with milestone detail files in `milestones/`. Used when the team executing the plan is the same team writing it, or when the work is about to start.
+
+**Initial Handout** — a lighter form used when the plan is **the opening move in a conversation between the program and an implementing team** (or between present and future work). It is not a throw-over-the-fence spec — it is the start of collaboration. Characteristics:
+- Stops at **epic level**. Each epic has enough description that a team can scope and estimate it, but no story or task breakdown — the implementing team owns that decomposition.
+- **No `milestones/` subdirectory.** Each stream gets one self-contained file at `planning/<stream-code>.md` that covers the stream's purpose, scope, target state, releases (with upstream objective IDs and windows when they exist), epics, and dependencies.
+- `PLAN.md` still has the milestone / release status table for navigation, but rows link to anchors inside stream files instead of separate detail files.
+- `streams.md` links to the per-stream files.
+- Explicitly frames itself as the beginning of communication: how to raise questions, what's provisional, what the program will decide vs. what the team decides.
+
+Initial Handout file layout:
+```
+planning/
+  PLAN.md               # Index dashboard — stream list, release status, cross-refs.
+  architecture.md       # Same as full mode.
+  notes.md              # Same as full mode.
+  streams.md            # Stream definitions + links to per-stream files.
+  <stream-code>.md      # One file per stream (e.g. sas.md, prd.md, aic.md).
+                        # Contains: purpose, scope, releases, epics, deps.
+```
+
+When publishing an Initial Handout to a wiki (Confluence, GitHub wiki, Obsidian, etc.), mirror the structure as separate pages with an index page that lists the reading order.
+
+When in doubt, default to Initial Handout mode for plans that span multiple teams or have long horizons, and upgrade a stream to a full decomposition at the moment its team is ready to start.
+
 ---
 
 ## Codebase Navigation
