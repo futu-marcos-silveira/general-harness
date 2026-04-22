@@ -207,3 +207,5 @@ When exploring an unfamiliar project, check for `docs/CODEMAPS/INDEX.md` first. 
 - Make trade-offs explicit.
 - Optimize for maintainability and evolvability.~
 - Everytime a commit is done mark the task, story or epic as completed in PLAN.md
+- Default to writing no comments. Add one only when the WHY is non-obvious (hidden constraint, subtle invariant, bug workaround). Don't explain WHAT — names do that. Don't reference the current task, PR, or caller in code. See [rules/common/clean-code.md](rules/common/clean-code.md) § Comments.
+- Commit messages: default to subject only (≤72 chars, imperative). Add a body only when the WHY is non-obvious — one short paragraph, no bullet lists, no file-by-file summary, no test plan. See [rules/common/git-workflow.md](rules/common/git-workflow.md) § Message Length.

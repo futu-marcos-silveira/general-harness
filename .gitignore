@@ -11,6 +11,7 @@ downloads/
 file-history/
 history.jsonl
 ide/
+image-cache/
 paste-cache/
 plans/
 projects/
