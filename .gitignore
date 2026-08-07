@@ -24,6 +24,12 @@ teams/
 telemetry/
 todos/
 
+# Generated status/cache files
+.last-cleanup
+.last-update-result.json
+stats-cache.json
+plugins/.last_inuse_sweep
+
 # Plugins (runtime state only — tracked plugins live in plugins/data/)
 plugins/blocklist.json
 plugins/cache/
