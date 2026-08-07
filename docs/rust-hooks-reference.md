@@ -1,11 +1,6 @@
----
-paths:
-  - "**/*.rs"
-  - "**/Cargo.toml"
----
 # Rust Hooks
 
-> This file extends [common/hooks.md](../common/hooks.md) with Rust-specific content.
+> This file extends [hooks-reference.md](./hooks-reference.md) with Rust-specific content.
 
 ## PostToolUse Hooks
 

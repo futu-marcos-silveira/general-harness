@@ -61,11 +61,4 @@ ALWAYS validate at system boundaries:
 
 ## Code Quality Checklist
 
-Before marking work complete:
-- [ ] Code is readable and well-named
-- [ ] Functions are small (<50 lines)
-- [ ] Each file has a single responsibility (size is secondary; 800-line hard ceiling)
-- [ ] No deep nesting (>4 levels)
-- [ ] Proper error handling
-- [ ] No hardcoded values (use constants or config)
-- [ ] No mutation (immutable patterns used)
+Before marking work complete, run the canonical checklist in [code-review.md](./code-review.md) § Review Checklist.

@@ -25,7 +25,7 @@ The Feature Implementation Workflow describes the development pipeline: research
    - Write tests first (RED)
    - Implement to pass tests (GREEN)
    - Refactor (IMPROVE)
-   - Verify 80%+ coverage
+   - Check coverage against the 80% benchmark (see testing.md)
 
 3. **Code Review**
    - Use **code-reviewer** agent immediately after writing code
@@ -33,7 +33,7 @@ The Feature Implementation Workflow describes the development pipeline: research
    - Fix MEDIUM issues when possible
 
 4. **Commit & Push**
-   - Detailed commit messages
+   - Concise commit messages: subject only (≤72 chars) by default
    - Follow conventional commits format
    - See [git-workflow.md](./git-workflow.md) for commit message format and PR process
 
@@ -42,3 +42,8 @@ The Feature Implementation Workflow describes the development pipeline: research
    - Resolve any merge conflicts
    - Ensure branch is up to date with target branch
    - Only request review after these checks pass
+
+## Agent Orchestration
+
+- Launch independent agents in parallel (one message, multiple Task calls), never sequentially when there is no dependency between them.
+- For complex problems, use split-role subagents (e.g. security, performance, consistency reviewers) and merge their findings.

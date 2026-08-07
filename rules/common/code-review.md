@@ -31,10 +31,12 @@ Before marking code complete:
 - [ ] Files are cohesive (<800 lines)
 - [ ] No deep nesting (>4 levels)
 - [ ] Errors are handled explicitly
+- [ ] No hardcoded values (use constants or config)
+- [ ] No mutation (immutable patterns used)
 - [ ] No hardcoded secrets or credentials
 - [ ] No console.log or debug statements
 - [ ] Tests exist for new functionality
-- [ ] Test coverage meets 80% minimum
+- [ ] Coverage is near the 80% benchmark — meaningful tests over count, per [testing.md](testing.md)
 
 ## Security Review Triggers
 
@@ -77,7 +79,7 @@ Use these agents for code review:
 2. Check security checklist first
 3. Review code quality checklist
 4. Run relevant tests
-5. Verify coverage >= 80%
+5. Check coverage against the 80% benchmark (see testing.md)
 6. Use appropriate agent for detailed review
 ```
 
@@ -121,4 +123,3 @@ This rule works with:
 - [testing.md](testing.md) - Test coverage requirements
 - [security.md](security.md) - Security checklist
 - [git-workflow.md](git-workflow.md) - Commit standards
-- [agents.md](agents.md) - Agent delegation

@@ -1,12 +1,6 @@
----
-paths:
-  - "**/*.kt"
-  - "**/*.kts"
-  - "**/build.gradle.kts"
----
 # Kotlin Hooks
 
-> This file extends [common/hooks.md](../common/hooks.md) with Kotlin-specific content.
+> This file extends [hooks-reference.md](./hooks-reference.md) with Kotlin-specific content.
 
 ## PostToolUse Hooks
 
