@@ -55,3 +55,13 @@ Thumbs.db
 # Tooling
 node_modules/
 __pycache__/
+
+# Managed/synced runtime state (new machine)
+.claude/settings.local.json
+policy-limits.json*
+remote-settings.json*
+plugins/plugin-directory-cache-v2.json
+plugins/store/
+plugins/synced/
+skills/.trash/
+skills/synced/
